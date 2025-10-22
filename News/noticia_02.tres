@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="NoticiaRecurso" load_steps=6 format=3 uid="uid://pqs212l4h5o5"]
+
+[ext_resource type="Script" uid="uid://b2b70gwstqhyj" path="res://Scripts/EfeitosRecurso.gd" id="2_5mf1a"]
+[ext_resource type="Script" uid="uid://heg1pl446u7h" path="res://Scripts/NoticiaRecurso.gd" id="2_qyelw"]
+
+[sub_resource type="Resource" id="Resource_tpvo2"]
+script = ExtResource("2_5mf1a")
+equipe = -2
+metadata/_custom_type_script = "uid://b2b70gwstqhyj"
+
+[sub_resource type="Resource" id="Resource_6qarl"]
+script = ExtResource("2_5mf1a")
+credibilidade = 1
+metadata/_custom_type_script = "uid://b2b70gwstqhyj"
+
+[sub_resource type="Resource" id="Resource_kqo6y"]
+script = ExtResource("2_5mf1a")
+metadata/_custom_type_script = "uid://b2b70gwstqhyj"
+
+[resource]
+script = ExtResource("2_qyelw")
+titulo = "CARTA 2"
+descricao = "aprovar diminui equipe em 2"
+topico_imagem = 2
+pilar_relacionado = 1
+efeitos_investigar = SubResource("Resource_6qarl")
+reacao_social_investigar = "@headline pipipipipi"
+efeitos_aprovar = SubResource("Resource_tpvo2")
+reacao_social_aprovar = "essa @headline é braba"
+efeitos_recusar = SubResource("Resource_kqo6y")
+reacao_social_recusar = "@headline comprada vendida maldita"
+metadata/_custom_type_script = "uid://heg1pl446u7h"

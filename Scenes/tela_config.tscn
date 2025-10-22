@@ -1,0 +1,161 @@
+[gd_scene load_steps=3 format=3 uid="uid://bcmwqes1w447f"]
+
+[ext_resource type="Theme" uid="uid://302hcbxwp6qk" path="res://Assets/Themes/TemaOpcoes.tres" id="1_am06j"]
+[ext_resource type="Script" uid="uid://dlsinptl0i2hg" path="res://Scripts/TelaConfig.gd" id="2_ekpvd"]
+
+[node name="TelaConfig" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_am06j")
+script = ExtResource("2_ekpvd")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="PainelConfig" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -141.5
+offset_top = -138.0
+offset_right = 141.5
+offset_bottom = 138.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PainelConfig"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+
+[node name="ContainerConfig" type="VBoxContainer" parent="PainelConfig/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 4
+
+[node name="Titulo" type="Label" parent="PainelConfig/MarginContainer/ContainerConfig"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 28
+text = "OPÇÕES"
+horizontal_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="PainelConfig/MarginContainer/ContainerConfig"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="SecaoAudio" type="GridContainer" parent="PainelConfig/MarginContainer/ContainerConfig"]
+layout_mode = 2
+size_flags_vertical = 4
+columns = 2
+
+[node name="OpcaoVolume" type="Label" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoAudio"]
+layout_mode = 2
+text = "VOLUME"
+vertical_alignment = 1
+
+[node name="SliderVolume" type="HSlider" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoAudio"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 10.0
+ticks_position = 3
+
+[node name="OpcaoMusica" type="Label" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoAudio"]
+layout_mode = 2
+text = "MÚSICA"
+vertical_alignment = 1
+
+[node name="SliderMusica" type="HSlider" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoAudio"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 10.0
+
+[node name="OpcaoSFX" type="Label" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoAudio"]
+layout_mode = 2
+text = "EFEITOS"
+vertical_alignment = 1
+
+[node name="SliderSFX" type="HSlider" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoAudio"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 10.0
+
+[node name="HSeparator3" type="HSeparator" parent="PainelConfig/MarginContainer/ContainerConfig"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="SecaoOpcoes" type="GridContainer" parent="PainelConfig/MarginContainer/ContainerConfig"]
+layout_mode = 2
+columns = 2
+
+[node name="OpcaoTamanho" type="Label" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoOpcoes"]
+layout_mode = 2
+text = "TAMANHO DA FONTE"
+
+[node name="BotaoTamanho" type="OptionButton" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoOpcoes"]
+layout_mode = 2
+item_count = 3
+popup/item_0/text = "PEQUENO"
+popup/item_0/id = 0
+popup/item_1/text = "MÉDIO"
+popup/item_1/id = 1
+popup/item_2/text = "GRANDE"
+popup/item_2/id = 2
+
+[node name="HSeparator" type="HSeparator" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoOpcoes"]
+layout_mode = 2
+
+[node name="HSeparator4" type="HSeparator" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoOpcoes"]
+layout_mode = 2
+
+[node name="OpcaoResetar" type="Label" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoOpcoes"]
+layout_mode = 2
+text = "ARQUIVO DE JOGO"
+
+[node name="BotaoResetar" type="Button" parent="PainelConfig/MarginContainer/ContainerConfig/SecaoOpcoes"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "RESETAR"
+
+[node name="Separador" type="HSeparator" parent="PainelConfig/MarginContainer/ContainerConfig"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PainelConfig/MarginContainer/ContainerConfig"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="BotaoRetornar" type="Button" parent="PainelConfig/MarginContainer/ContainerConfig/HBoxContainer"]
+custom_minimum_size = Vector2(72, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "RETORNAR"
+
+[node name="BotaoSair" type="Button" parent="PainelConfig/MarginContainer/ContainerConfig/HBoxContainer"]
+custom_minimum_size = Vector2(72, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SAIR"

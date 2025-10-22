@@ -1,0 +1,199 @@
+[gd_scene load_steps=9 format=3 uid="uid://c7t0fl2lw7lbm"]
+
+[ext_resource type="Script" uid="uid://cfjx530apxyx4" path="res://Scripts/decisao_especial.gd" id="1_8ghue"]
+[ext_resource type="Theme" uid="uid://jwrbxfyjtxt1" path="res://Assets/Themes/TemaDecisao.tres" id="1_8ptr3"]
+[ext_resource type="Texture2D" uid="uid://c4io5b5pagton" path="res://Assets/UI/PC Style UI/CLASSIC HC WINDOW.png" id="3_qxyhu"]
+[ext_resource type="Texture2D" uid="uid://3ioyjh8i2ci2" path="res://Assets/UI/PC Style UI/Treasures91.png" id="4_hanpv"]
+[ext_resource type="Texture2D" uid="uid://c8588toum0itw" path="res://Assets/UI/PC Style UI/editor_icon.png" id="5_qxyhu"]
+[ext_resource type="Texture2D" uid="uid://cf3p2qkuxorl4" path="res://Assets/UI/PC Style UI/Border13.png" id="6_qxyhu"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_krfwi"]
+texture = ExtResource("3_qxyhu")
+texture_margin_left = 7.0
+texture_margin_top = 22.00387
+texture_margin_right = 6.9748325
+texture_margin_bottom = 6.8985553
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yc524"]
+texture = ExtResource("6_qxyhu")
+texture_margin_left = 3.16642
+texture_margin_top = 3.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[node name="DecisaoEspecial" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_8ptr3")
+script = ExtResource("1_8ghue")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="PainelEmail" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.09
+anchor_top = 0.1
+anchor_right = 0.92
+anchor_bottom = 0.9
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_krfwi")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PainelEmail"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="PainelEmail/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PainelEmail/VBoxContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="ContainerConteudo" type="GridContainer" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+columns = 2
+
+[node name="Spacer" type="VSeparator" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo"]
+layout_mode = 2
+
+[node name="InfoAssunto" type="HBoxContainer" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo"]
+layout_mode = 2
+
+[node name="AssuntoEmail" type="Label" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo/InfoAssunto"]
+layout_mode = 2
+text = "ASSUNTO EMAIL"
+
+[node name="VSeparator" type="VSeparator" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo/InfoAssunto"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 4
+
+[node name="TagEmail" type="Label" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo/InfoAssunto"]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_font_sizes/font_size = 10
+text = "TAG CLASSE"
+
+[node name="IconRemetente" type="TextureRect" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_hanpv")
+stretch_mode = 4
+
+[node name="NomeRemetente" type="Label" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo"]
+layout_mode = 2
+text = "NOME REMETENTE"
+
+[node name="HSeparator" type="VSeparator" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo"]
+layout_mode = 2
+
+[node name="CorpoEmail" type="RichTextLabel" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/line_separation = 3
+text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+fit_content = true
+
+[node name="SpacerBranco1" type="VSeparator" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo"]
+layout_mode = 2
+
+[node name="SpacerBranco2" type="VSeparator" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo"]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+
+[node name="Spacer4" type="VSeparator" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo"]
+layout_mode = 2
+
+[node name="BotaoResponder" type="Button" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerConteudo"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "RESPONDER"
+
+[node name="ContainerResposta" type="GridContainer" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+columns = 2
+
+[node name="IconEditor" type="TextureRect" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta"]
+custom_minimum_size = Vector2(64, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("5_qxyhu")
+stretch_mode = 3
+
+[node name="AbaResposta" type="HBoxContainer" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta"]
+custom_minimum_size = Vector2(240, 0)
+layout_mode = 2
+size_flags_horizontal = 2
+size_flags_vertical = 4
+
+[node name="RespostasOpcoes" type="PanelContainer" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta/AbaResposta"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxTexture_yc524")
+
+[node name="ColorRect" type="ColorRect" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta/AbaResposta/RespostasOpcoes"]
+visible = false
+layout_mode = 2
+color = Color(0.07103992, 0.3055052, 0.33287388, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta/AbaResposta/RespostasOpcoes"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta/AbaResposta/RespostasOpcoes/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="RichTextLabel" type="RichTextLabel" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta/AbaResposta/RespostasOpcoes/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+theme_override_constants/line_separation = 1
+text = "Responder email"
+fit_content = true
+
+[node name="HSeparator" type="HSeparator" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta/AbaResposta/RespostasOpcoes/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="BlocoRespostas" type="HBoxContainer" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta/AbaResposta/RespostasOpcoes/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 32
+
+[node name="BotaoResposta1" type="Button" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta/AbaResposta/RespostasOpcoes/MarginContainer/VBoxContainer/BlocoRespostas"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "RESPOSTA 1"
+
+[node name="BotaoResposta2" type="Button" parent="PainelEmail/VBoxContainer/MarginContainer/VBoxContainer/ContainerResposta/AbaResposta/RespostasOpcoes/MarginContainer/VBoxContainer/BlocoRespostas"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "RESPOSTA 2"
+
+[node name="Timer" type="Timer" parent="."]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

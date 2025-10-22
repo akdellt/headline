@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="NoticiaRecurso" load_steps=6 format=3 uid="uid://cmx50ers82pbr"]
+
+[ext_resource type="Script" uid="uid://b2b70gwstqhyj" path="res://Scripts/EfeitosRecurso.gd" id="2_4kp1p"]
+[ext_resource type="Script" uid="uid://heg1pl446u7h" path="res://Scripts/NoticiaRecurso.gd" id="3_udb7y"]
+
+[sub_resource type="Resource" id="Resource_51qoc"]
+script = ExtResource("2_4kp1p")
+metadata/_custom_type_script = "uid://b2b70gwstqhyj"
+
+[sub_resource type="Resource" id="Resource_wmnkg"]
+script = ExtResource("2_4kp1p")
+metadata/_custom_type_script = "uid://b2b70gwstqhyj"
+
+[sub_resource type="Resource" id="Resource_ebbl2"]
+script = ExtResource("2_4kp1p")
+metadata/_custom_type_script = "uid://b2b70gwstqhyj"
+
+[resource]
+script = ExtResource("3_udb7y")
+titulo = "CARTA 3"
+descricao = "teste de sequencia"
+topico_imagem = 5
+pilar_relacionado = 1
+efeitos_investigar = SubResource("Resource_wmnkg")
+reacao_social_investigar = "when i hood when i hood when i hood"
+efeitos_aprovar = SubResource("Resource_51qoc")
+reacao_social_aprovar = "no matter what they say no matter what they do we con resonate resonate"
+efeitos_recusar = SubResource("Resource_ebbl2")
+reacao_social_recusar = "pois é"
+metadata/_custom_type_script = "uid://heg1pl446u7h"

@@ -1,0 +1,18 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# User generated content, exports, etc.
+*.pck
+*.zip
+*.exe
+*.dll
+*.dmg
+*.app
+*.apk
+*.aab
+*.wasm
+*.html
+*.js
+*.jar
+*.war

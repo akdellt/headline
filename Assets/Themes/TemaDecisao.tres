@@ -1,0 +1,66 @@
+[gd_resource type="Theme" load_steps=8 format=3 uid="uid://jwrbxfyjtxt1"]
+
+[ext_resource type="FontFile" uid="uid://ces56i0nwxscq" path="res://Assets/Fonts/alphbeta.ttf" id="1_f6vht"]
+[ext_resource type="Texture2D" uid="uid://dn65xd60c2t4g" path="res://Assets/UI/PC Style UI/borda_hover.png" id="1_jhe7a"]
+[ext_resource type="Texture2D" uid="uid://cf3p2qkuxorl4" path="res://Assets/UI/PC Style UI/Border13.png" id="1_t7v26"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_pq6ro"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+texture = ExtResource("1_jhe7a")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 5.0
+texture_margin_bottom = 6.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+region_rect = Rect2(0, 0, 270, 220)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jhe7a"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+texture = ExtResource("1_t7v26")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t7v26"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3smec"]
+
+[resource]
+default_font = ExtResource("1_f6vht")
+default_font_size = 8
+Button/colors/font_color = Color(0.1882353, 0.20392157, 0.42745098, 1)
+Button/colors/font_focus_color = Color(0.34509805, 0.36078432, 0.5803922, 1)
+Button/colors/font_hover_color = Color(0.34509805, 0.36078432, 0.5803922, 1)
+Button/colors/font_hover_pressed_color = Color(0.34509805, 0.36078432, 0.5803922, 1)
+Button/colors/font_pressed_color = Color(0.34509805, 0.36078432, 0.5803922, 1)
+Button/font_sizes/font_size = 12
+Button/styles/hover = SubResource("StyleBoxTexture_pq6ro")
+Button/styles/normal = SubResource("StyleBoxTexture_jhe7a")
+Button/styles/pressed = SubResource("StyleBoxTexture_pq6ro")
+GridContainer/constants/h_separation = 0
+GridContainer/constants/v_separation = 0
+HSeparator/styles/separator = SubResource("StyleBoxTexture_t7v26")
+Label/colors/font_color = Color(0.1882353, 0.20392157, 0.42745098, 1)
+Label/colors/font_outline_color = Color(0.1882353, 0.20392157, 0.42745098, 1)
+Label/font_sizes/font_size = 14
+MarginContainer/constants/margin_bottom = 8
+MarginContainer/constants/margin_left = 16
+MarginContainer/constants/margin_right = 16
+MarginContainer/constants/margin_top = 12
+RichTextLabel/colors/default_color = Color(0.1882353, 0.20392157, 0.42745098, 1)
+RichTextLabel/colors/font_outline_color = Color(0.1882353, 0.20392157, 0.42745098, 1)
+RichTextLabel/constants/line_separation = 3
+RichTextLabel/font_sizes/normal_font_size = 8
+VBoxContainer/constants/separation = 6
+VSeparator/constants/separation = 64
+VSeparator/styles/separator = SubResource("StyleBoxTexture_3smec")

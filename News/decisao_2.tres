@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="DecisaoRecurso" load_steps=8 format=3 uid="uid://btsbkly08gflo"]
+
+[ext_resource type="Script" uid="uid://br6cdaabj6kjk" path="res://Scripts/OpcaoRecurso.gd" id="1_rxw2t"]
+[ext_resource type="Script" uid="uid://6cwp4sixpm5n" path="res://Scripts/DecisaoRecurso.gd" id="2_0wdxh"]
+[ext_resource type="Script" uid="uid://b2b70gwstqhyj" path="res://Scripts/EfeitosRecurso.gd" id="4_e8fbv"]
+
+[sub_resource type="Resource" id="Resource_cvpas"]
+script = ExtResource("4_e8fbv")
+financeiro = 1
+equipe = -2
+metadata/_custom_type_script = "uid://b2b70gwstqhyj"
+
+[sub_resource type="Resource" id="Resource_o2og7"]
+script = ExtResource("1_rxw2t")
+texto_opcao = "VIVA A TECNOLOGIA"
+texto_prompt_confirmacao = "Estamos na era da modernidade e da agilidade, apoio trocar nosso pessoal por IA"
+efeitos = SubResource("Resource_cvpas")
+metadata/_custom_type_script = "uid://br6cdaabj6kjk"
+
+[sub_resource type="Resource" id="Resource_x38lk"]
+script = ExtResource("4_e8fbv")
+financeiro = -1
+equipe = 2
+metadata/_custom_type_script = "uid://b2b70gwstqhyj"
+
+[sub_resource type="Resource" id="Resource_37oau"]
+script = ExtResource("1_rxw2t")
+texto_opcao = "ORIGINALIDADE"
+texto_prompt_confirmacao = "Somos uma empresa séria, como ficariam nossos funcionários sem ter o que escrever? Se liga doente"
+efeitos = SubResource("Resource_x38lk")
+metadata/_custom_type_script = "uid://br6cdaabj6kjk"
+
+[resource]
+script = ExtResource("2_0wdxh")
+titulo = "CHAT GPT QUAL A SUA BENÇÃO"
+tag_email = 1
+nome_remetente = "Lafufu Bulala - Estagiária"
+email_remetente = "Olá chefia, pensei em uma ideia milionária pra gente! E se a gente usasse IA pra fazer os nossos textos e manchetes? Iam sair 10, 20 furos por dia e o jronal só ia crescer mais. Eu posso ajudar!
+"
+opcoes = Array[ExtResource("1_rxw2t")]([SubResource("Resource_o2og7"), SubResource("Resource_37oau")])
+classe_gatilho = 2
+metadata/_custom_type_script = "uid://6cwp4sixpm5n"

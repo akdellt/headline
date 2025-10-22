@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="DecisaoRecurso" load_steps=8 format=3 uid="uid://bmvb2dkxmdx81"]
+
+[ext_resource type="Script" uid="uid://br6cdaabj6kjk" path="res://Scripts/OpcaoRecurso.gd" id="1_o0fvb"]
+[ext_resource type="Script" uid="uid://6cwp4sixpm5n" path="res://Scripts/DecisaoRecurso.gd" id="2_aoi51"]
+[ext_resource type="Script" uid="uid://b2b70gwstqhyj" path="res://Scripts/EfeitosRecurso.gd" id="4_pgyyi"]
+
+[sub_resource type="Resource" id="Resource_nb25r"]
+script = ExtResource("4_pgyyi")
+financeiro = -1
+equipe = 2
+metadata/_custom_type_script = "uid://b2b70gwstqhyj"
+
+[sub_resource type="Resource" id="Resource_0g0og"]
+script = ExtResource("1_o0fvb")
+texto_opcao = "FÉRIAS GERAL"
+texto_prompt_confirmacao = "Bom dia minha amada, diga ao povo que declaro férias para todos por um mês, vamos todos para Noronha!"
+efeitos = SubResource("Resource_nb25r")
+metadata/_custom_type_script = "uid://br6cdaabj6kjk"
+
+[sub_resource type="Resource" id="Resource_gp5ho"]
+script = ExtResource("4_pgyyi")
+financeiro = 1
+equipe = -2
+metadata/_custom_type_script = "uid://b2b70gwstqhyj"
+
+[sub_resource type="Resource" id="Resource_hjavu"]
+script = ExtResource("1_o0fvb")
+texto_opcao = "E EU COM ISSO?"
+texto_prompt_confirmacao = "Ana, trabalhar é dever de todos, pouco me importa se eles estão a se jogar de pontes, quero pra amanhã a notícia na minha frente!"
+efeitos = SubResource("Resource_gp5ho")
+metadata/_custom_type_script = "uid://br6cdaabj6kjk"
+
+[resource]
+script = ExtResource("2_aoi51")
+titulo = "VAMOS NOS MATAR"
+tag_email = 1
+nome_remetente = "Ano Boleno - Jornalista Chefe"
+email_remetente = "Equipe baixissima faz alguma coisa!!!"
+opcoes = Array[ExtResource("1_o0fvb")]([SubResource("Resource_0g0og"), SubResource("Resource_hjavu")])
+classe_gatilho = 2
+gatilho_limite_max = false
+metadata/_custom_type_script = "uid://6cwp4sixpm5n"

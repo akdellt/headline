@@ -1,0 +1,78 @@
+[gd_scene load_steps=5 format=3 uid="uid://d2murf4hh5aqu"]
+
+[ext_resource type="Theme" uid="uid://302hcbxwp6qk" path="res://Assets/Themes/TemaOpcoes.tres" id="1_qws6k"]
+[ext_resource type="Script" uid="uid://d2083nk24842x" path="res://Scripts/GameOver.gd" id="2_g8bk7"]
+[ext_resource type="Texture2D" uid="uid://dphdpgrlc4t0n" path="res://Assets/UI/pc/BlankNewspaper_game_over.png" id="3_g8bk7"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fa7yd"]
+texture = ExtResource("3_g8bk7")
+
+[node name="TelaGameOver" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_qws6k")
+script = ExtResource("2_g8bk7")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="PainelConfig" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -141.5
+offset_top = -138.0
+offset_right = 141.5
+offset_bottom = 138.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_fa7yd")
+
+[node name="MarginContainer" type="MarginContainer" parent="PainelConfig"]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/margin_top = 24
+
+[node name="ContainerConfig" type="VBoxContainer" parent="PainelConfig/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="DescricaoFim" type="RichTextLabel" parent="PainelConfig/MarginContainer/ContainerConfig"]
+layout_mode = 2
+text = "TAL TAL COISA ACONTECEU E VOCÊ FOI DEMITIDO!"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="DuracaoCargo" type="Label" parent="PainelConfig/MarginContainer/ContainerConfig"]
+layout_mode = 2
+text = "TEMPO NO COMANDO: "
+
+[node name="Separador" type="HSeparator" parent="PainelConfig/MarginContainer/ContainerConfig"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PainelConfig/MarginContainer/ContainerConfig"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="BotaoSair" type="Button" parent="PainelConfig/MarginContainer/ContainerConfig/HBoxContainer"]
+custom_minimum_size = Vector2(72, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SAIR"

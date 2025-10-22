@@ -1,0 +1,94 @@
+[gd_scene load_steps=6 format=3 uid="uid://cy40o82cs86nw"]
+
+[ext_resource type="Script" uid="uid://er12y8lem2f6" path="res://Scripts/MenuPrincipal.gd" id="1_dtib4"]
+[ext_resource type="Theme" uid="uid://cidh6w72d3ihh" path="res://Assets/Themes/TemaHeadline.tres" id="1_y4xp8"]
+[ext_resource type="PackedScene" uid="uid://bcmwqes1w447f" path="res://Scenes/tela_config.tscn" id="2_uveev"]
+[ext_resource type="Texture2D" uid="uid://b7fjbe8a6st38" path="res://Backgrounds/news collage.jpg" id="3_xe6lt"]
+[ext_resource type="FontFile" uid="uid://kmmomg6dani3" path="res://Assets/Fonts/Canyon Racer Game Over.ttf" id="4_cabj8"]
+
+[node name="MenuPrincipal" type="Control"]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_y4xp8")
+script = ExtResource("1_dtib4")
+
+[node name="Background" type="TextureRect" parent="."]
+modulate = Color(0.46229059, 0.46229064, 0.4622904, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_xe6lt")
+expand_mode = 2
+stretch_mode = 6
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -128.0
+offset_top = -147.0
+offset_right = 128.0
+offset_bottom = 147.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BlocoMenu" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="TituloJogo" type="Label" parent="MarginContainer/BlocoMenu"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4_cabj8")
+theme_override_font_sizes/font_size = 60
+text = "HEADLINE"
+horizontal_alignment = 1
+
+[node name="Spacer" type="HSeparator" parent="MarginContainer/BlocoMenu"]
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="BotaoIniciar" type="Button" parent="MarginContainer/BlocoMenu"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "INICIAR"
+
+[node name="BotaoConfig" type="Button" parent="MarginContainer/BlocoMenu"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "OPÇÕES"
+
+[node name="BotaoCreditos" type="Button" parent="MarginContainer/BlocoMenu"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "CRÉDITOS"
+
+[node name="BotaoSair" type="Button" parent="MarginContainer/BlocoMenu"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "SAIR"
+
+[node name="TelaConfig" parent="." instance=ExtResource("2_uveev")]
+visible = false
+layout_mode = 1
+
+[connection signal="pressed" from="MarginContainer/BlocoMenu/BotaoIniciar" to="." method="_on_botao_iniciar_pressed"]
+[connection signal="pressed" from="MarginContainer/BlocoMenu/BotaoConfig" to="." method="_on_botao_config_pressed"]
+[connection signal="pressed" from="MarginContainer/BlocoMenu/BotaoSair" to="." method="_on_botao_sair_pressed"]

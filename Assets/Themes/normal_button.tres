@@ -1,0 +1,6 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://c8716bo0f2vn"]
+
+[ext_resource type="Texture2D" uid="uid://bvhpl7jmd6824" path="res://Assets/UI/Sprites/UI_TravelBook_Frame01a.png" id="1_8rwmv"]
+
+[resource]
+texture = ExtResource("1_8rwmv")

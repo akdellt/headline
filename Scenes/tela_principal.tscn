@@ -1,0 +1,546 @@
+[gd_scene load_steps=41 format=3 uid="uid://bs6ryadd8gnqo"]
+
+[ext_resource type="Theme" uid="uid://cidh6w72d3ihh" path="res://Assets/Themes/TemaHeadline.tres" id="1_2p5ll"]
+[ext_resource type="Script" uid="uid://dbmbo04n2lbh2" path="res://Scripts/TelaPrincipal.gd" id="1_5ep64"]
+[ext_resource type="Texture2D" uid="uid://3ioyjh8i2ci2" path="res://Assets/UI/PC Style UI/Treasures91.png" id="3_fftyx"]
+[ext_resource type="Texture2D" uid="uid://bnbk8vkkhqlgm" path="res://Assets/UI/PC Style UI/Treasures92.png" id="4_1gdho"]
+[ext_resource type="Texture2D" uid="uid://coafb1a0le0nd" path="res://Backgrounds/teste1.png" id="4_fftyx"]
+[ext_resource type="Texture2D" uid="uid://jpprgqlaew70" path="res://Assets/Placeholders/moldura placeholder.jpg" id="4_w52hb"]
+[ext_resource type="Texture2D" uid="uid://walmdq6cxbf1" path="res://Assets/Placeholders/moldura placeholder.png" id="5_rmfxk"]
+[ext_resource type="Texture2D" uid="uid://co18irc1y5xi6" path="res://Assets/UI/pc/atlases/desktop_atlas.tres" id="7_hq68d"]
+[ext_resource type="Texture2D" uid="uid://d30u40vea205f" path="res://Assets/Icons/headline_logo_claro_clean.png" id="9_fftyx"]
+[ext_resource type="Texture2D" uid="uid://d31w38llvrlky" path="res://Assets/Placeholders/card placeholder.jpg" id="9_w6jsq"]
+[ext_resource type="FontFile" uid="uid://kmmomg6dani3" path="res://Assets/Fonts/Canyon Racer Game Over.ttf" id="10_fftyx"]
+[ext_resource type="Texture2D" uid="uid://clole8dx1txjs" path="res://Assets/UI/pc/atlases/menu_icon_atlas.tres" id="10_w6jsq"]
+[ext_resource type="Texture2D" uid="uid://d2i7h13jgejlv" path="res://Assets/UI/PC Style UI/SCROLLING BOX.png" id="11_1gdho"]
+[ext_resource type="Script" uid="uid://bcrxjq726dihd" path="res://Scripts/GerenciadorJogo.gd" id="11_c37ix"]
+[ext_resource type="Script" uid="uid://heg1pl446u7h" path="res://Scripts/NoticiaRecurso.gd" id="12_bge3e"]
+[ext_resource type="Resource" uid="uid://bx0kkwi85tll5" path="res://News/noticia_01.tres" id="13_44qhm"]
+[ext_resource type="Texture2D" uid="uid://doj24yw1axx70" path="res://Assets/UI/PC Style UI/base_2.png" id="13_rmfxk"]
+[ext_resource type="Texture2D" uid="uid://0onlmj1c8ily" path="res://Assets/UI/Barras/classe_barra_3.tres" id="14_fftyx"]
+[ext_resource type="Resource" uid="uid://pqs212l4h5o5" path="res://News/noticia_02.tres" id="14_xukyi"]
+[ext_resource type="Texture2D" uid="uid://cdtjp4dnlnarv" path="res://Assets/UI/pc/atlases/saude_icon_atlas.tres" id="15_fftyx"]
+[ext_resource type="Resource" uid="uid://cmx50ers82pbr" path="res://News/noticia_03.tres" id="15_u8ru2"]
+[ext_resource type="Texture2D" uid="uid://701hnbjtsuxm" path="res://Assets/UI/pc/atlases/governo_icon_atlas.tres" id="16_c37ix"]
+[ext_resource type="Script" uid="uid://6cwp4sixpm5n" path="res://Scripts/DecisaoRecurso.gd" id="16_mgp5p"]
+[ext_resource type="Texture2D" uid="uid://cma7yq6xkaae6" path="res://Assets/UI/pc/atlases/social_icon_atlas.tres" id="17_bge3e"]
+[ext_resource type="Resource" uid="uid://bmvb2dkxmdx81" path="res://News/decisao_01.tres" id="17_rvn3p"]
+[ext_resource type="Resource" uid="uid://btsbkly08gflo" path="res://News/decisao_2.tres" id="18_u0kij"]
+[ext_resource type="Texture2D" uid="uid://yjubakygjs5m" path="res://Assets/Cards/noticia_saude_hospital.jpg" id="27_bge3e"]
+[ext_resource type="Texture2D" uid="uid://we6dvmqy1miq" path="res://Assets/Cards/noticia_saude_bem_estar.jpg" id="28_44qhm"]
+[ext_resource type="Texture2D" uid="uid://dimjaoqg7lymm" path="res://Assets/Cards/noticia_governo_predios.jpg" id="29_xukyi"]
+[ext_resource type="Texture2D" uid="uid://bogy66ihrtxmc" path="res://Assets/Cards/noticia_governo_documentos.jpg" id="30_c37ix"]
+[ext_resource type="Texture2D" uid="uid://cfp3q3bx0m0kd" path="res://Assets/Cards/noticia_social.png" id="31_bge3e"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bge3e"]
+texture = ExtResource("4_1gdho")
+texture_margin_left = 2.0
+texture_margin_top = 2.0
+texture_margin_right = 2.0
+texture_margin_bottom = 2.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fftyx"]
+texture = ExtResource("7_hq68d")
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 32.0
+texture_margin_bottom = 32.00195
+expand_margin_left = 16.0
+expand_margin_top = 16.0
+expand_margin_right = 16.0
+expand_margin_bottom = 30.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mb2q8"]
+bg_color = Color(0.34509805, 0.36078432, 0.5803922, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.1882353, 0.20392157, 0.42745098, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_6luw1"]
+font = ExtResource("10_fftyx")
+font_size = 28
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_44qhm"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fftyx"]
+bg_color = Color(0.1882353, 0.20392157, 0.42745098, 0.5882353)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c37ix"]
+texture = ExtResource("11_1gdho")
+texture_margin_left = 0.9785623
+texture_margin_top = 16.0
+texture_margin_right = 13.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w52hb"]
+texture = ExtResource("13_rmfxk")
+texture_margin_left = 6.0
+texture_margin_top = 12.0
+texture_margin_right = 7.0
+texture_margin_bottom = 7.015311
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rmfxk"]
+content_margin_top = 10.0
+texture = ExtResource("13_rmfxk")
+texture_margin_left = 7.0
+texture_margin_top = 12.0
+texture_margin_right = 7.077017
+texture_margin_bottom = 7.057603
+region_rect = Rect2(0, 0, 525, 371)
+
+[node name="TelaPrincipal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_2p5ll")
+script = ExtResource("1_5ep64")
+icone_citacao = ExtResource("3_fftyx")
+metadata/_edit_use_anchors_ = true
+
+[node name="FundoEscritorio" type="TextureRect" parent="."]
+modulate = Color(0.61960787, 0.61960787, 0.61960787, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_fftyx")
+expand_mode = 2
+stretch_mode = 6
+
+[node name="ColorRect" type="ColorRect" parent="FundoEscritorio"]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.108
+anchor_top = 0.656
+anchor_right = 0.108
+anchor_bottom = 0.656
+offset_left = -39.120003
+offset_top = -41.160004
+offset_right = 38.879997
+offset_bottom = 40.839996
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LayoutPrincipal" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="PainelEsquerdo" type="Control" parent="MarginContainer/LayoutPrincipal"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Panel" type="Panel" parent="MarginContainer/LayoutPrincipal/PainelEsquerdo"]
+visible = false
+custom_minimum_size = Vector2(100, 50)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -55.5
+offset_top = 53.0
+offset_right = 44.5
+offset_bottom = 103.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_bge3e")
+
+[node name="Mês" type="Label" parent="MarginContainer/LayoutPrincipal/PainelEsquerdo/Panel"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -17.0
+offset_right = 28.0
+offset_bottom = 17.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.078431375, 0.2901961, 0.39215687, 1)
+theme_override_font_sizes/font_size = 24
+text = "01"
+
+[node name="Ano" type="Label" parent="MarginContainer/LayoutPrincipal/PainelEsquerdo/Panel"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -27.0
+offset_top = -17.0
+offset_bottom = 17.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.078431375, 0.2901961, 0.39215687, 1)
+theme_override_font_sizes/font_size = 24
+text = "25"
+
+[node name="PortaRetrato" type="Control" parent="MarginContainer/LayoutPrincipal/PainelEsquerdo"]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -46.5
+offset_top = 13.0
+offset_right = 43.5
+offset_bottom = 121.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+
+[node name="FotoEditor" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelEsquerdo/PortaRetrato"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.08726646
+texture = ExtResource("4_w52hb")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="MolduraArte" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelEsquerdo/PortaRetrato"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.08726646
+texture = ExtResource("5_rmfxk")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="PainelDireito" type="VBoxContainer" parent="MarginContainer/LayoutPrincipal"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 4.0
+theme_override_constants/separation = 32
+
+[node name="Monitor" type="Panel" parent="MarginContainer/LayoutPrincipal/PainelDireito"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_fftyx")
+
+[node name="LayoutMonitor" type="HBoxContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TelaSite" type="VBoxContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 3.0
+
+[node name="Header" type="Panel" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite"]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mb2q8")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite/Header"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -135.0
+offset_top = -12.0
+offset_right = 135.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 66
+
+[node name="Logo" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite/Header/HBoxContainer"]
+custom_minimum_size = Vector2(46, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_fftyx")
+expand_mode = 2
+stretch_mode = 5
+
+[node name="Headline" type="Label" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite/Header/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+text = "HEADLINE"
+label_settings = SubResource("LabelSettings_6luw1")
+
+[node name="BotaoConfig" type="Button" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite/Header/HBoxContainer"]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_44qhm")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_44qhm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fftyx")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_fftyx")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_44qhm")
+icon = ExtResource("10_w6jsq")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Noticia" type="Panel" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_c37ix")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite/Noticia"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -6.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_right = 40
+
+[node name="LayoutConteudo" type="VBoxContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite/Noticia/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_constants/separation = 8
+
+[node name="Manchete" type="Label" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite/Noticia/MarginContainer/LayoutConteudo"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_color = Color(0.34509805, 0.36078432, 0.5803922, 1)
+theme_override_font_sizes/font_size = 14
+text = "OS ESCOLHIDOS"
+
+[node name="ImagemNoticia" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite/Noticia/MarginContainer/LayoutConteudo"]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("9_w6jsq")
+expand_mode = 2
+stretch_mode = 6
+
+[node name="DescricaoNoticia" type="RichTextLabel" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaSite/Noticia/MarginContainer/LayoutConteudo"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 3.0
+theme_override_font_sizes/normal_font_size = 12
+text = "Surge uma lista supostamente oficial de indivíduos que tiveram acesso ao tratamento contra a doença em segredo antes do lançamento inicial. Lista é composta de políticos, artistas e empresários"
+fit_content = true
+
+[node name="TelaStatus" type="VBoxContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Classes" type="Panel" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 6.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_w52hb")
+
+[node name="LayoutClasses" type="VBoxContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -42.0
+offset_top = -42.0
+offset_right = 42.0
+offset_bottom = 42.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+columns = 2
+
+[node name="Financeiro" type="Label" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_stretch_ratio = 3.0
+theme_override_font_sizes/font_size = 10
+text = "FINANCEIRO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BarraFinanceiro" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("14_fftyx")
+
+[node name="Equipe" type="Label" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_stretch_ratio = 3.0
+theme_override_font_sizes/font_size = 10
+text = "EQUIPE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BarraEquipe" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("14_fftyx")
+
+[node name="Pressao" type="Label" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_stretch_ratio = 3.0
+theme_override_font_sizes/font_size = 10
+text = "PRESSÃO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BarraPressao" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("14_fftyx")
+
+[node name="Credibilidade" type="Label" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_stretch_ratio = 3.0
+theme_override_font_sizes/font_size = 10
+text = "CREDIBILIDADE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BarraCredibilidade" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("14_fftyx")
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 16
+
+[node name="LayoutPilares" type="HBoxContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 8
+
+[node name="PilarSaude" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/LayoutPilares"]
+modulate = Color(0.34509805, 0.36078432, 0.5803922, 1)
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture = ExtResource("15_fftyx")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="PilarGoverno" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/LayoutPilares"]
+modulate = Color(0.34509805, 0.36078432, 0.5803922, 1)
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture = ExtResource("16_c37ix")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="PilarSocial" type="TextureRect" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Classes/LayoutClasses/LayoutPilares"]
+modulate = Color(0.34509805, 0.36078432, 0.5803922, 1)
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture = ExtResource("17_bge3e")
+expand_mode = 2
+stretch_mode = 4
+
+[node name="Notificacoes" type="Panel" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus"]
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 3.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_rmfxk")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Notificacoes"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.04918033
+anchor_top = 0.15384616
+anchor_right = 0.94262296
+anchor_bottom = 0.9102564
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 3
+
+[node name="FeedContainer" type="VBoxContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/Monitor/LayoutMonitor/TelaStatus/Notificacoes/ScrollContainer"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="MesaMargem" type="MarginContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito"]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
+
+[node name="Mesa" type="HBoxContainer" parent="MarginContainer/LayoutPrincipal/PainelDireito/MesaMargem"]
+layout_mode = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="Botao1" type="Button" parent="MarginContainer/LayoutPrincipal/PainelDireito/MesaMargem/Mesa"]
+custom_minimum_size = Vector2(112, 32)
+layout_mode = 2
+text = "INVESTIGAR"
+
+[node name="Botao2" type="Button" parent="MarginContainer/LayoutPrincipal/PainelDireito/MesaMargem/Mesa"]
+custom_minimum_size = Vector2(112, 32)
+layout_mode = 2
+text = "PUBLICAR"
+
+[node name="Botao3" type="Button" parent="MarginContainer/LayoutPrincipal/PainelDireito/MesaMargem/Mesa"]
+custom_minimum_size = Vector2(112, 32)
+layout_mode = 2
+text = "RECUSAR"
+
+[node name="GerenciadorJogo" type="Node" parent="."]
+script = ExtResource("11_c37ix")
+cartas_noticias = Array[ExtResource("12_bge3e")]([ExtResource("13_44qhm"), ExtResource("14_xukyi"), ExtResource("15_u8ru2")])
+cartas_decisoes = Array[ExtResource("16_mgp5p")]([ExtResource("17_rvn3p"), ExtResource("18_u0kij")])
+imagens_db = Dictionary[int, Texture2D]({
+1: ExtResource("27_bge3e"),
+2: ExtResource("28_44qhm"),
+3: ExtResource("29_xukyi"),
+4: ExtResource("30_c37ix"),
+5: ExtResource("31_bge3e")
+})
+
+[node name="Timer" type="Timer" parent="."]
+one_shot = true
+
+[connection signal="pressed" from="MarginContainer/LayoutPrincipal/PainelDireito/MesaMargem/Mesa/Botao1" to="." method="_botao1_pressionado"]
+[connection signal="pressed" from="MarginContainer/LayoutPrincipal/PainelDireito/MesaMargem/Mesa/Botao2" to="." method="_botao2_pressionado"]
+[connection signal="pressed" from="MarginContainer/LayoutPrincipal/PainelDireito/MesaMargem/Mesa/Botao3" to="." method="_botao3_pressionado"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
